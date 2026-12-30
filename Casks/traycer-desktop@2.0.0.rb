@@ -20,14 +20,14 @@ cask "traycer-desktop@2.0.0" do
 
     app "Traycer.app"
   end
-  # Linux AppImage casks require Homebrew >= 4.5.0.
+  # Linux AppImage casks require Homebrew >= 5.1.12.
   on_linux do
     depends_on arch: :x86_64
 
     sha256 "898ffd2e6b183cf3e8167bd406840c6b2d8eebd20831629ff55c4d3b18eda70d"
     url "https://github.com/traycerai/traycer/releases/download/desktop-v2.0.0/traycer-desktop-linux-x86_64.AppImage"
 
-    appimage "traycer-desktop-linux-x86_64.AppImage"
+    app_image "traycer-desktop-linux-x86_64.AppImage"
   end
 
   name "Traycer"
