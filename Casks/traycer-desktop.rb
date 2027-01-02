@@ -3,17 +3,17 @@
 cask "traycer-desktop" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.0.2"
+  version "2.0.3"
 
   on_macos do
     on_arm do
-      sha256 "84b6ab12c1095631b3df68a877e0e071ee181e68e29a4a9848bee1b6a586b443"
-      url "https://github.com/traycerai/traycer/releases/download/desktop-v2.0.2/traycer-desktop-macos-arm64.dmg"
+      sha256 "8d1be9bae056522b2eea7474ca33acac7a27ddc2c2332bc86cf95d178c15105e"
+      url "https://github.com/traycerai/traycer/releases/download/desktop-v2.0.3/traycer-desktop-macos-arm64.dmg"
     end
 
     on_intel do
-      sha256 "48676751a0fa1e2975dab5fd2d48bebd44a2ec0ec1088ac5c6d8bd46535e576a"
-      url "https://github.com/traycerai/traycer/releases/download/desktop-v2.0.2/traycer-desktop-macos-x64.dmg"
+      sha256 "36a4ea25c985e4a8335c91bb3448d997f9def704ce7e5cec05dcfb13f0d65586"
+      url "https://github.com/traycerai/traycer/releases/download/desktop-v2.0.3/traycer-desktop-macos-x64.dmg"
     end
 
     depends_on macos: :ventura
@@ -24,8 +24,8 @@ cask "traycer-desktop" do
   on_linux do
     depends_on arch: :x86_64
 
-    sha256 "9fe61398b3ae5e874370d32bb6aa58703c0ebb35015ae8999a20c0d262c6adb1"
-    url "https://github.com/traycerai/traycer/releases/download/desktop-v2.0.2/traycer-desktop-linux-x86_64.AppImage"
+    sha256 "d8bebfbcc742dfad6a087a91f6f618f31c2e109683eb2a9a3062062d85898c94"
+    url "https://github.com/traycerai/traycer/releases/download/desktop-v2.0.3/traycer-desktop-linux-x86_64.AppImage"
 
     app_image "traycer-desktop-linux-x86_64.AppImage"
   end
